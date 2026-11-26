@@ -1,0 +1,429 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="American Heritage Construction LLC. Residential painting, drywall repair and home improvements in Northern Virginia.">
+<title>American Heritage Construction LLC</title>
+
+<style>
+:root {
+  --navy: #142439;
+  --gold: #b99b61;
+  --white: #ffffff;
+  --light: #f4f4f4;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #263343;
+  background: var(--white);
+  line-height: 1.7;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+  border-bottom: 4px solid var(--gold);
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 48px);
+  letter-spacing: 3px;
+  margin: 0;
+}
+
+.subtitle {
+  color: var(--gold);
+  letter-spacing: 6px;
+  font-size: 17px;
+}
+
+nav {
+  background: #0d1929;
+  padding: 16px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 5px 18px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.hero {
+  background: linear-gradient(135deg, #142439, #30465f);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-family: Georgia, serif;
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1.2;
+  margin: 20px auto;
+  max-width: 850px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 750px;
+  margin: 20px auto;
+}
+
+.gold {
+  color: var(--gold);
+}
+
+.button {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 14px 28px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+  margin-top: 20px;
+}
+
+.button:hover {
+  background: #d6bc87;
+}
+
+section {
+  padding: 65px 24px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.section-title {
+  text-align: center;
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin-top: 0;
+}
+
+.intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 35px;
+}
+
+.services {
+  background: var(--light);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.service-card {
+  background: white;
+  padding: 30px;
+  border-top: 4px solid var(--gold);
+  box-shadow: 0 4px 15px #0000000d;
+  border-radius: 4px;
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
+
+.service-card ul {
+  padding-left: 20px;
+}
+
+.about {
+  text-align: center;
+}
+
+.about p {
+  max-width: 850px;
+  margin: 20px auto;
+}
+
+.values {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.values h2 {
+  color: var(--gold);
+}
+
+.values h3 {
+  color: var(--gold);
+}
+
+.contact {
+  background: var(--light);
+  text-align: center;
+}
+
+.notice {
+  background: #fff8e8;
+  border-left: 4px solid var(--gold);
+  padding: 18px;
+  max-width: 750px;
+  margin: 30px auto;
+}
+
+footer {
+  background: #0d1929;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 4px solid var(--gold);
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 65px 20px;
+  }
+
+  nav a {
+    margin: 5px 9px;
+  }
+
+  section {
+    padding: 45px 20px;
+  }
+
+  .subtitle {
+    letter-spacing: 3px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>AMERICAN HERITAGE</h1>
+  <div class="subtitle">CONSTRUCTION LLC</div>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#services">SERVICES</a>
+  <a href="#about">ABOUT US</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="gold">NORTHERN VIRGINIA</div>
+
+  <h2>Built on Integrity.<br>Finished with Pride.</h2>
+
+  <p>Residential Painting, Drywall Repair
+  &amp; Home Improvements</p>
+
+  <p>Quality craftsmanship. Attention to detail.
+  Professional service.</p>
+
+  <a class="button" href="#services">
+    EXPLORE OUR PLANNED SERVICES
+  </a>
+</section>
+
+<section class="services" id="services">
+  <div class="container">
+
+    <h2 class="section-title">Our Planned Services</h2>
+
+    <p class="intro">
+      Practical residential improvement solutions
+      designed to enhance the appearance, comfort
+      and value of your home.
+    </p>
+
+    <div class="grid">
+
+      <article class="service-card">
+        <h3>Painting</h3>
+        <p>Professional residential interior
+        and exterior painting.</p>
+
+        <ul>
+          <li>Interior wall painting</li>
+          <li>Ceiling painting</li>
+          <li>Exterior painting</li>
+          <li>Doors and baseboards</li>
+          <li>Trim and molding painting</li>
+          <li>Garage painting</li>
+          <li>Surface preparation</li>
+          <li>Priming and finishing</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Drywall Repair</h3>
+        <p>Wall and ceiling restoration
+        with attention to detail.</p>
+
+        <ul>
+          <li>Drywall hole repairs</li>
+          <li>Wall and ceiling cracks</li>
+          <li>Drywall installation</li>
+          <li>Taping and joint finishing</li>
+          <li>Skim coating</li>
+          <li>Sanding and smoothing</li>
+          <li>Damaged drywall replacement</li>
+          <li>Paint-ready finishing</li>
+        </ul>
+      </article>
+
+      <article class="service-card">
+        <h3>Home Improvements</h3>
+        <p>Practical improvements for
+        residential properties.</p>
+
+        <ul>
+          <li>Minor interior renovations</li>
+          <li>Baseboard installation</li>
+          <li>Trim and molding</li>
+          <li>Interior door replacement</li>
+          <li>Rental property improvements</li>
+          <li>Property preparation for sale</li>
+          <li>Residential cosmetic repairs</li>
+        </ul>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="container">
+
+    <h2 class="section-title">About Our Company</h2>
+
+    <p>
+      American Heritage Construction LLC is a
+      Virginia-based company established to provide
+      residential painting, drywall repair and
+      home improvement services throughout
+      Northern Virginia.
+    </p>
+
+    <p>
+      Our mission is to deliver dependable
+      workmanship, transparent pricing, respect
+      for your property and professional
+      customer service.
+    </p>
+
+    <p>
+      We believe that every project deserves
+      careful preparation, attention to detail
+      and pride in the finished result.
+    </p>
+
+  </div>
+</section>
+
+<section class="values">
+  <div class="container">
+
+    <h2 class="section-title">Our Commitment</h2>
+
+    <div class="grid">
+
+      <div>
+        <h3>Integrity</h3>
+        <p>Clear communication and
+        transparent business practices.</p>
+      </div>
+
+      <div>
+        <h3>Craftsmanship</h3>
+        <p>Careful preparation and
+        attention to every detail.</p>
+      </div>
+
+      <div>
+        <h3>Professionalism</h3>
+        <p>Respect for your home,
+        your time and your investment.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container">
+
+    <h2 class="section-title">Service Area</h2>
+
+    <p>McLean, Virginia</p>
+
+    <p>
+      Fairfax • Arlington • Vienna • Falls Church
+      • Reston • Herndon • Great Falls
+      • Tysons • Northern Virginia
+    </p>
+
+    <div class="notice">
+      <strong>Coming Soon</strong>
+      <p>
+        This website is a development preview.
+        Contractor licensing is pending.
+        Services and estimate requests will become
+        available after required licensing
+        and business preparations are complete.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <strong>AMERICAN HERITAGE CONSTRUCTION LLC</strong>
+
+  <p>Built on Integrity. Finished with Pride.</p>
+
+  <p>Northern Virginia, USA</p>
+
+  <small>
+    &copy; 2026 American Heritage Construction LLC.
+    All rights reserved.
+  </small>
+</footer>
+
+</body>
+</html>
