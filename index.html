@@ -4,10 +4,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="American Heritage Construction LLC - Residential painting, drywall repair and home improvements in Northern Virginia.">
+
+<meta name="description" content="American Heritage Construction LLC - Residential Painting, Drywall Repair and Home Improvements in Northern Virginia.">
+
 <title>American Heritage Construction LLC</title>
 
 <style>
+
 :root {
   --navy: #142439;
   --gold: #b99b61;
@@ -29,6 +32,21 @@ body {
   color: #263343;
   background: white;
   line-height: 1.7;
+}
+
+.topbar {
+  background: #0d1929;
+  color: white;
+  text-align: center;
+  padding: 10px 15px;
+  font-size: 14px;
+}
+
+.topbar a {
+  color: #e4c98f;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 12px;
 }
 
 header {
@@ -74,14 +92,15 @@ nav a:hover {
 .hero {
   background:
     linear-gradient(
-      rgba(10,22,38,0.72),
-      rgba(10,22,38,0.65)
+      rgba(10,22,38,0.60),
+      rgba(10,22,38,0.60)
     ),
     url('house.jpg') center center / cover no-repeat;
+
   background-color: var(--navy);
   color: white;
   text-align: center;
-  padding: 125px 20px;
+  padding: 110px 20px;
   min-height: 550px;
   display: flex;
   flex-direction: column;
@@ -117,7 +136,7 @@ nav a:hover {
   text-decoration: none;
   font-weight: bold;
   border-radius: 4px;
-  margin-top: 25px;
+  margin: 12px 5px;
 }
 
 .button:hover {
@@ -229,6 +248,34 @@ section {
   text-align: center;
 }
 
+.contact-card {
+  background: white;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 40px 20px;
+  border-top: 5px solid var(--gold);
+  border-radius: 6px;
+  box-shadow: 0 5px 20px #00000012;
+}
+
+.contact-card h3 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  color: var(--navy);
+}
+
+.contact-link {
+  color: var(--navy);
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-link:hover {
+  color: #92743c;
+}
+
 .notice {
   background: #fff8e8;
   border-left: 4px solid var(--gold);
@@ -249,7 +296,13 @@ footer strong {
   letter-spacing: 2px;
 }
 
+footer a {
+  color: #e4c98f;
+  text-decoration: none;
+}
+
 @media (max-width: 600px) {
+
   .hero {
     padding: 65px 20px;
     min-height: 450px;
@@ -270,22 +323,53 @@ footer strong {
   .service-card img {
     height: 230px;
   }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-link {
+    font-size: 17px;
+  }
 }
+
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+
+  <a href="tel:+15716929288">
+    &#9742; 571-692-9288
+  </a>
+
+  <a href="mailto:pjbednarski@gmail.com">
+    &#9993; pjbednarski@gmail.com
+  </a>
+
+  <span>McLean, Virginia</span>
+
+</div>
+
 <header>
+
   <h1>AMERICAN HERITAGE</h1>
-  <div class="subtitle">CONSTRUCTION LLC</div>
+
+  <div class="subtitle">
+    CONSTRUCTION LLC
+  </div>
+
 </header>
 
 <nav aria-label="Main navigation">
+
   <a href="#home">HOME</a>
   <a href="#services">SERVICES</a>
   <a href="#about">ABOUT US</a>
-  <a href="#contact">SERVICE AREA</a>
+  <a href="#area">SERVICE AREA</a>
+  <a href="#contact">CONTACT US</a>
+
 </nav>
 
 <main>
@@ -294,25 +378,42 @@ footer strong {
 
   <div class="gold">NORTHERN VIRGINIA</div>
 
-  <h2>Built on Integrity.<br>
-  Finished with Pride.</h2>
+  <h2>
+    Built on Integrity.<br>
+    Finished with Pride.
+  </h2>
 
-  <p>Residential Painting, Drywall Repair
-  &amp; Home Improvements</p>
+  <p>
+    Residential Painting, Drywall Repair
+    &amp; Home Improvements
+  </p>
 
-  <p>Quality craftsmanship. Attention to detail.
-  Professional service.</p>
+  <p>
+    Quality craftsmanship. Attention to detail.
+    Professional service.
+  </p>
 
-  <a class="button" href="#services">
-    EXPLORE OUR PLANNED SERVICES
-  </a>
+  <div>
+
+    <a class="button" href="#services">
+      EXPLORE OUR SERVICES
+    </a>
+
+    <a class="button" href="#contact">
+      CONTACT US
+    </a>
+
+  </div>
 
 </section>
 
 <section class="services" id="services">
+
   <div class="container">
 
-    <h2 class="section-title">Our Planned Services</h2>
+    <h2 class="section-title">
+      Our Planned Services
+    </h2>
 
     <p class="intro">
       Residential improvement solutions designed
@@ -325,15 +426,17 @@ footer strong {
       <article class="service-card">
 
         <img src="painting.jpg"
-        alt="Illustration of professional interior painting"
+        alt="Illustration of professional residential painting"
         loading="lazy">
 
         <div class="card-content">
 
           <h3>Residential Painting</h3>
 
-          <p>Transform your home with beautiful
-          colors and carefully prepared surfaces.</p>
+          <p>
+            Transform your home with beautiful
+            colors and carefully prepared surfaces.
+          </p>
 
           <ul>
             <li>Interior wall painting</li>
@@ -347,6 +450,7 @@ footer strong {
           </ul>
 
         </div>
+
       </article>
 
       <article class="service-card">
@@ -359,8 +463,10 @@ footer strong {
 
           <h3>Drywall Repair</h3>
 
-          <p>Restore damaged walls and ceilings
-          to a smooth, paint-ready finish.</p>
+          <p>
+            Restore damaged walls and ceilings
+            to a smooth, paint-ready finish.
+          </p>
 
           <ul>
             <li>Drywall hole repairs</li>
@@ -374,6 +480,7 @@ footer strong {
           </ul>
 
         </div>
+
       </article>
 
       <article class="service-card">
@@ -386,8 +493,10 @@ footer strong {
 
           <h3>Home Improvements</h3>
 
-          <p>Practical improvements that refresh
-          and enhance residential properties.</p>
+          <p>
+            Practical improvements that refresh
+            and enhance residential properties.
+          </p>
 
           <ul>
             <li>Minor interior renovations</li>
@@ -400,6 +509,7 @@ footer strong {
           </ul>
 
         </div>
+
       </article>
 
     </div>
@@ -411,12 +521,16 @@ footer strong {
     </p>
 
   </div>
+
 </section>
 
 <section class="about" id="about">
+
   <div class="container">
 
-    <h2 class="section-title">About Our Company</h2>
+    <h2 class="section-title">
+      About Our Company
+    </h2>
 
     <p>
       American Heritage Construction LLC is a
@@ -447,50 +561,135 @@ footer strong {
     </p>
 
   </div>
+
 </section>
 
 <section class="values">
+
   <div class="container">
 
-    <h2 class="section-title">Our Commitment</h2>
+    <h2 class="section-title">
+      Our Commitment
+    </h2>
 
     <div class="grid">
 
       <div>
+
         <h3>Integrity</h3>
-        <p>Clear communication and transparent
-        business practices.</p>
+
+        <p>
+          Clear communication and transparent
+          business practices.
+        </p>
+
       </div>
 
       <div>
+
         <h3>Craftsmanship</h3>
-        <p>Careful preparation and attention
-        to every detail.</p>
+
+        <p>
+          Careful preparation and attention
+          to every detail.
+        </p>
+
       </div>
 
       <div>
+
         <h3>Professionalism</h3>
-        <p>Respect for your home, your time
-        and your investment.</p>
+
+        <p>
+          Respect for your home, your time
+          and your investment.
+        </p>
+
       </div>
 
     </div>
+
   </div>
+
+</section>
+
+<section class="about" id="area">
+
+  <div class="container">
+
+    <h2 class="section-title">
+      Our Planned Service Area
+    </h2>
+
+    <h3>Based in McLean, Virginia</h3>
+
+    <p>
+      McLean &bull; Fairfax &bull; Arlington
+      &bull; Vienna &bull; Falls Church
+      &bull; Reston &bull; Herndon
+      &bull; Great Falls &bull; Tysons
+      &bull; Oakton &bull; Northern Virginia
+    </p>
+
+  </div>
+
 </section>
 
 <section class="contact" id="contact">
+
   <div class="container">
 
-    <h2 class="section-title">Our Planned Service Area</h2>
+    <h2 class="section-title">
+      Contact Us
+    </h2>
 
-    <h3>McLean, Virginia</h3>
-
-    <p>
-      Fairfax &bull; Arlington &bull; Vienna
-      &bull; Falls Church &bull; Reston
-      &bull; Herndon &bull; Great Falls
-      &bull; Tysons &bull; Northern Virginia
+    <p class="intro">
+      Contact us for general company information
+      and questions about our upcoming business launch.
     </p>
+
+    <div class="contact-card">
+
+      <h3>
+        American Heritage Construction LLC
+      </h3>
+
+      <p><strong>Telephone</strong></p>
+
+      <p>
+        <a class="contact-link"
+        href="tel:+15716929288">
+          571-692-9288
+        </a>
+      </p>
+
+      <p><strong>Email Address</strong></p>
+
+      <p>
+        <a class="contact-link"
+        href="mailto:pjbednarski@gmail.com">
+          pjbednarski@gmail.com
+        </a>
+      </p>
+
+      <p><strong>Location</strong></p>
+
+      <p>
+        McLean, Virginia<br>
+        Northern Virginia, USA
+      </p>
+
+      <a class="button"
+      href="tel:+15716929288">
+        CALL US
+      </a>
+
+      <a class="button"
+      href="mailto:pjbednarski@gmail.com">
+        EMAIL US
+      </a>
+
+    </div>
 
     <div class="notice">
 
@@ -507,17 +706,34 @@ footer strong {
     </div>
 
   </div>
+
 </section>
 
 </main>
 
 <footer>
 
-  <strong>AMERICAN HERITAGE CONSTRUCTION LLC</strong>
+  <strong>
+    AMERICAN HERITAGE CONSTRUCTION LLC
+  </strong>
 
-  <p>Built on Integrity. Finished with Pride.</p>
+  <p>
+    Built on Integrity. Finished with Pride.
+  </p>
 
-  <p>Northern Virginia, USA</p>
+  <p>McLean, Virginia, USA</p>
+
+  <p>
+    <a href="tel:+15716929288">
+      571-692-9288
+    </a>
+  </p>
+
+  <p>
+    <a href="mailto:pjbednarski@gmail.com">
+      pjbednarski@gmail.com
+    </a>
+  </p>
 
   <small>
     &copy; 2026 American Heritage Construction LLC.
